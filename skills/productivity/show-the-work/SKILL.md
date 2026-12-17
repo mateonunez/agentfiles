@@ -14,6 +14,12 @@ I want to understand what happens before reading the verification details.
 
 **Example.** For a 90-second feature recap, show the action in the app, diagram what happens behind it, then show the result and one error recovery. The separate test receipt can carry the full matrix.
 
+For a PR visual, use the project's current UI or an approved artifact as the reference for type, color and spacing. Feature one behavior per visual and reserve accent color for the state that matters. Use a real capture for UI behavior or a labeled excerpt for observed terminal or test output. Check legibility at the size reviewers will see.
+
+**Example.** [Pitwall's recovery report](https://github.com/mateonunez/pitwall/pull/42/artifacts/2) uses the product's near-black surface, sans headings, fine dividers and amber status accent. Monospace is reserved for output from the synthetic fixture. The three rows show the state before exit, the saved session and the resumed terminal.
+
+For evidence destined for a GitHub pull request, follow the GitHub PR Artifacts steps in `review-the-diff` for commit association, publication and readback.
+
 ## Failure modes
 
 - Turning a change log into slides or a video of bullet lists.
