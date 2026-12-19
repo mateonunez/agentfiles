@@ -10,7 +10,7 @@ I want the next agent to pick up the lesson at the point where it can change beh
 1. Find the real case, the wrong behavior and what changed the outcome. Check another occurrence or the owning source when possible. Separate a recurring preference from one project's stack or a temporary workaround.
 2. Choose the home that gets used. Put enforceable behavior in the local check or script, project facts in the owning docs, and repeated cross-project behavior in a skill. A short use case and a concrete decision should fit on the first read.
 3. For a skill, write a name people can remember, an honest trigger and one before-and-after example. Try a representative prompt that should activate it and a nearby prompt that should use another skill. Keep execution authority with the user and the project.
-4. Check the instruction through its normal entrypoint and link to the owner of any executable rule. Capture the retained limitation when the evidence is partial.
+4. Run the prompt through the actual entrypoint without the original conversation. Inspect the decision it produces. Remove superseded examples from references and default prompts so the older advice cannot win on the next run. Link to the owning check. Capture the retained limitation when the evidence is partial.
 
 **Example.** Several agents confused successful upload with acceptance. Put artifact validation in the release check, add the reusable wording to the release skill and link the actual check from the repo guide.
 

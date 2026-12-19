@@ -12,7 +12,7 @@ I use motion to show relationships, progress or a change the user should underst
 3. Reuse assets and reserve layout space. Load expensive assets near use, idle when the scene stops changing and measure an actual device for smoothness and performance. Preserve platform navigation with touch and keyboard.
 4. Test first render, change of direction, resize, reduced motion and the fallback. Exercise the final path on the intended device or report the remaining check.
 
-**Example.** To show what fits inside a product, use a poster first, then a scene with closed, open, detail and overview states. Keep the contents and chapter controls usable as normal web content.
+**Example.** An animated logo is also a home link. Test it at navigation size from a different page. Moving over it can reveal a detail. Clicking, tapping or pressing Enter must navigate immediately, even midway through the effect. Let it settle, try it again and verify the link with motion reduced. If a static icon shares the drawing, compare the export with the resting pose.
 
 ## Failure modes
 

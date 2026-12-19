@@ -1,11 +1,12 @@
 {
   "name": "mateonunez-skills",
   "version": "1.0.0",
-  "description": "18 agent skills for building, reviewing, and proving what shipped.",
+  "description": "Code review, testing and release checks for coding agents.",
   "skills": [
     "./skills/engineering/from-brief-to-build",
     "./skills/engineering/find-the-fault",
     "./skills/engineering/review-the-diff",
+    "./skills/engineering/review-a-repository",
     "./skills/engineering/prove-the-release",
     "./skills/engineering/compare-like-for-like",
     "./skills/engineering/command-line-craft",
@@ -20,6 +21,7 @@
     "./skills/misc/keyboard-first",
     "./skills/misc/motion-with-purpose",
     "./skills/personal/colemak-by-default",
+    "./skills/personal/mate-identity",
     "./skills/personal/clean-sweep"
   ]
 }

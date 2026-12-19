@@ -24,13 +24,16 @@ while IFS= read -r skill_md; do
     continue
   fi
   if [ -e "$target" ] || [ -L "$target" ]; then
-    printf 'Existing skill needs review: %s\n' "$target" >&2
+    printf 'Existing skill needs review: %s\nCheckout version: %s\n' "$target" "$src" >&2
     conflict=1
   else
     pending+=("$src")
   fi
 done <<< "$catalog"
-[ "$conflict" -eq 0 ] || exit 1
+if [ "$conflict" -ne 0 ]; then
+  echo 'No links created. Compare the paths above, keep any local edits and rerun after resolving conflicts.' >&2
+  exit 1
+fi
 
 for src in "${pending[@]+${pending[@]}}"; do
   target="$dest/${src##*/}"
