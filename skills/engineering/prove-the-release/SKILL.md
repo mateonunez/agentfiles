@@ -12,7 +12,9 @@ I want a release verdict grounded in what people can install or use.
 3. Match the destination's receipt to that artifact. Distinguish built, uploaded, processed, available, installed and exercised. Confirm the expected identity, environment and artifact on the actual runtime or device where scope allows.
 4. Record the observed result at each relevant step. Name the next action, prerequisite and owner for anything that still gates the intended outcome. Only perform release operations the user authorized.
 
-**Example.** Both archives exist and pass signature checks. An internal channel has processed one and the other is still uploading. The latter has no availability result. Installation on both target devices is a separate check.
+**Web example.** A preview can be healthy while the public domain serves yesterday’s build. Match the production deployment to its source, then request the public URL and check a change a visitor can see. For shared links, inspect the initial HTML as a crawler would and fetch the referenced image. A platform’s cached preview needs its own observation.
+
+**Package example.** Both archives exist and pass signature checks. An internal channel has processed one and the other is still uploading. The latter has no availability result. Installation on both target devices is a separate check.
 
 ## Failure modes
 

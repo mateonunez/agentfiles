@@ -13,6 +13,8 @@ I want to know which choice works best for the constraint we actually have.
 
 **Example.** Two approaches process the same clip. One is faster and cheaper but misreads a critical field. Report its advantage and the quality failure, then recommend the option appropriate for a correctness-first workflow.
 
+For an automation claim, measure through acceptance. Separate elapsed time from time spent by the requester and reviewer. Include retries and corrections. When only generation was timed, report generation latency and leave time saved open.
+
 ## Failure modes
 
 - Comparing differently configured runs as if they used the same test.

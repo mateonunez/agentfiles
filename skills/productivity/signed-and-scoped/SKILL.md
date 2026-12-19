@@ -9,10 +9,11 @@ I want history to say what changed in the project's own language, and each write
 
 1. Check the current diff and staged paths. Read recent commit subjects, recent PR titles when relevant, and the repo's scope catalogue or commitlint configuration. Use a scope already established for this change.
 2. Use `type(scope): imperative subject` for my commits. Keep it specific enough to understand in a log. Use the repository's existing PR title format.
-3. Treat staging, committing, pushing, opening a PR or issue, merging and releasing as distinct operations. Perform the requested operation within its current scope. Creating a commit needs explicit authorization for this work.
-4. When authorized to commit, use a GPG-signed commit with one subject line and verify the resulting signature and staged scope. A proposed subject can be returned directly.
+3. Distinguish local edits, branch creation, staging, committing, pushing, opening a PR or issue, merging and releasing. Perform the requested operation within its current scope. Creating a commit needs explicit authorization for this work.
+4. For a personal repo, compare the effective author, committer and signing key with trusted personal history. Scope any necessary overrides to this work. When authorized, GPG-sign one subject line. Verify the resulting identity, signature and changed paths before delivery.
+5. For a protected merge, check the reviewed head, required checks and outstanding reviews. An administrator exception needs explicit authority for this PR and revision. Pin the head on the merge and stop if it changes. Check the target branch afterward.
 
-**Example.** If the diff changes PR layout checks and history uses `ci`, propose `fix(ci): run layout smoke checks on pull requests`.
+**Example.** A test checks that a command arrives in a terminal. If the repo uses `cli`, propose `test(cli): check that resume reaches the selected pane`. Claim session recovery only when the change verifies the original session returned.
 
 ## Failure modes
 

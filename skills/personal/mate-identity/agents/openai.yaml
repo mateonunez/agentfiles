@@ -1,0 +1,6 @@
+interface:
+  display_name: "The Mate’s Way"
+  short_description: "Apply Mate’s voice and working habits to personal projects"
+  default_prompt: "Use $mate-identity to review this personal project. Show one change in context and try the next action a reader would take."
+policy:
+  allow_implicit_invocation: false

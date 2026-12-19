@@ -14,6 +14,8 @@ I want the agent to understand the path before changing it, then keep moving unt
 
 **Example.** For “show import progress,” trace the current request and its recovery path. Reuse the existing status component. Ask about background continuation only if it changes what users can do. Exercise start, completion and failure on the running app.
 
+For a delegated action, follow the decision past the happy path. Identify what the agent may change, how a person can inspect the consequence and what happens if the reply is lost. For example, after a publish request times out, reconcile the remote result before offering a retry that could publish twice.
+
 ## Failure modes
 
 - Starting a second system before finding the one the repo already owns.

@@ -16,7 +16,9 @@ For a handoff, record:
 
 Put the update in the existing source the reader uses. Keep the scope and authorization as they were. When resuming, reread the checkpoint, verify the actual checkout, identity and runtime, then continue from the next check. Resolve inconsistencies against current evidence.
 
-**Example.** “Playlist opens and starts track two in the fixture. Branch `fix/playlist-context`, two local edits. Next: press Skip in the same playlist and verify track three plays.”
+Keep one non-sensitive detail someone can recognize after the interruption. If the underlying state changed, identify which earlier claims still hold before repeating work.
+
+**Example.** “The fixture played track two in Night Drive. Branch `fix/playlist-context`, two local edits. Reopen the player with a slow refresh. Verify Night Drive is still selected before pressing Skip. Expect track three.”
 
 ## Failure modes
 

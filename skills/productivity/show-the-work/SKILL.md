@@ -20,6 +20,8 @@ For a PR visual, use the project's current UI or an approved artifact as the ref
 
 For evidence destined for a GitHub pull request, follow the GitHub PR Artifacts steps in `review-the-diff` for commit association, publication and readback.
 
+For a repository landing page, keep the first useful result in selectable text. Give meaningful images an accessible description and decorative ones empty alt text. Follow relative links from the rendered page, including a narrow view with media unavailable. Date a launch film when its numbers diverge from the live catalog.
+
 ## Failure modes
 
 - Turning a change log into slides or a video of bullet lists.
